@@ -46,7 +46,7 @@ Add <kbd>Control</kbd> to any of the shortcuts, for example <kbd>Control</kbd> <
 
 ## On an external display
 
-When the MacBook is connected to a monitor, <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>4</kbd> works on any screen: drag the selection on the display you want. The full keyboard list, including how to change the keys, is in [Mac screenshot shortcuts](/blog/mac-screenshot-shortcuts).
+When the MacBook is connected to a monitor, <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>4</kbd> works on any screen: drag the selection on the display you want. The full list of macOS screenshot shortcut keys, including how to change them, is in [Mac screenshot shortcuts](/blog/mac-screenshot-shortcuts).
 
 ## Website screenshots on a MacBook
 
