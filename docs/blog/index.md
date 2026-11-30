@@ -8,7 +8,7 @@ description: "Guides to screenshots on Mac: shortcuts, the Snipping Tool equival
 
 <p class="lead">Short, practical guides to taking screenshots on a Mac, checked against Apple's own documentation. Where a website is the subject, they also show how Shotscreen Browser, a free frameless browser for clean website screenshots, fits in.</p>
 
-## [Mac screenshot shortcuts: every key combo](/blog/mac-screenshot-shortcuts)
+## [Mac screenshot shortcuts: every macOS shortcut key](/blog/mac-screenshot-shortcuts)
 
 Every Mac screenshot shortcut in one table: Shift-Command-3, 4 and 5, window captures, copying to the clipboard instead of a file, and how to change the keys.
 
