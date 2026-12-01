@@ -26,17 +26,21 @@ Every screen capture hotkey on a Mac starts with <kbd>Shift</kbd> and <kbd>Comma
 | Open a menu, then <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>4</kbd> and drag | Menu items | A file on the desktop |
 | <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>5</kbd> | Opens the Screenshot app with every option | The location set in Options |
 | <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>6</kbd> | The Touch Bar, on MacBook Pro models that have one | A file on the desktop |
-| <kbd>Control</kbd> plus any of the above | The same area | The clipboard only |
+| <kbd>Control</kbd> added to any capture shortcut above, such as <kbd>Control</kbd> <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>3</kbd> | The same area | The clipboard only |
 
 Press the keys together and let go. By default, screenshots save to your desktop as PNG files whose names start with "Screenshot" and include the date and time. Before macOS Ventura the names started with "Screen Shot".
 
 Shift-Command-6 has a second job on new systems: on macOS 27 Golden Gate or later with Siri AI (Beta) turned on, Apple lists it for asking Siri about a selected area of the screen.
 
-The macOS steps here were checked against Apple's [macOS User Guide](https://support.apple.com/guide/mac-help/take-screenshots-or-screen-recordings-mh26782/mac) for macOS 27 Golden Gate, [Apple's screenshot guide](https://support.apple.com/en-us/102646) and Apple's [Mac keyboard shortcuts](https://support.apple.com/en-us/102650) list in November 2026. They have worked the same way since macOS Mojave unless noted.
+The macOS steps here were checked against Apple's [macOS User Guide](https://support.apple.com/guide/mac-help/take-screenshots-or-screen-recordings-mh26782/mac) for macOS 27 Golden Gate, [Apple's screenshot guide](https://support.apple.com/en-us/102646) and Apple's [Mac keyboard shortcuts](https://support.apple.com/en-us/102650) list in November 2026, and rechecked on 1 December 2026. They have worked the same way since macOS Mojave unless noted.
 
 ## Selecting an area: Shift-Command-4
 
-The pointer turns into a crosshair. Drag over the portion of the screen you want, then release the mouse or trackpad button to take the shot.
+1. Press <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>4</kbd>. The pointer turns into a crosshair.
+2. Drag over the portion of the screen you want.
+3. Release the mouse button (or the trackpad button) to take the screenshot.
+
+While dragging:
 
 - Hold <kbd>Space</kbd> while dragging to move the selection instead of resizing it.
 - Press <kbd>Esc</kbd> to cancel.
@@ -74,7 +78,7 @@ Hold <kbd>Control</kbd> with any shortcut: <kbd>Control</kbd> <kbd>Shift</kbd> <
 
 ## The Snipping Tool shortcut on Mac
 
-People coming from Windows look for <kbd>Windows</kbd> <kbd>Shift</kbd> <kbd>S</kbd>. A Mac has no Snipping Tool, but <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>4</kbd> does the rectangle snip, <kbd>Control</kbd> <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>4</kbd> sends it to the clipboard, and <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>5</kbd> is the closest thing to the Snipping Tool overlay. Each Snipping Tool mode is matched to its Mac equivalent in [the shortcut for Snipping Tool on Mac](/blog/snipping-tool-mac).
+People coming from Windows look for <kbd>Windows</kbd> <kbd>Shift</kbd> <kbd>S</kbd>. A Mac has no Snipping Tool, but <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>4</kbd> does the rectangle snip, <kbd>Control</kbd> <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>4</kbd> sends it to the clipboard, and <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>5</kbd> is the closest thing to the Snipping Tool overlay. Each Snipping Tool mode is matched to its Mac equivalent in the guide to the [shortcut for Snipping Tool on Mac](/blog/snipping-tool-mac).
 
 ## Change the shortcuts
 
