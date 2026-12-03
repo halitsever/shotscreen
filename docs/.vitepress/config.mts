@@ -76,6 +76,7 @@ export default defineConfig({
   base: "/shotscreen/",
   sitemap: { hostname: site },
   head: [
+    ["link", { rel: "icon", type: "image/png", href: "/shotscreen/logo.png" }],
     /** Cloudflare Web Analytics, one token for every page on projects.halit.org. */
     ["script", { defer: "", src: "https://static.cloudflareinsights.com/beacon.min.js", "data-cf-beacon": '{"token": "dd7e54d3f48841c187d72d9dbb92a6b6"}' }],
     ["meta", { property: "og:site_name", content: "Shotscreen Browser" }],
