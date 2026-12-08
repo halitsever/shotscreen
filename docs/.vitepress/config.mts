@@ -47,7 +47,7 @@ function postJsonLd(fm: Record<string, any>, url: string) {
       url,
       mainEntityOfPage: url,
       datePublished: fm.date,
-      dateModified: fm.date,
+      dateModified: fm.updated ?? fm.date,
       inLanguage: "en",
       image: `${site}og.png`,
       keywords: fm.keyword,
@@ -96,6 +96,7 @@ export default defineConfig({
     fm.head.push(["meta", { property: "og:type", content: fm.date ? "article" : "website" }]);
     if (fm.date) fm.head.push(["script", { type: "application/ld+json" }, JSON.stringify(postJsonLd(fm, url))]);
     else if (fm.faq?.length) fm.head.push(["script", { type: "application/ld+json" }, JSON.stringify({ "@context": "https://schema.org", ...faqJsonLd(fm.faq) })]);
+    if (fm.updated) fm.head.push(["meta", { property: "article:modified_time", content: fm.updated }]);
     fm.head.push(
       ["link", { rel: "canonical", href: url }],
       ["meta", { property: "og:url", content: url }],
