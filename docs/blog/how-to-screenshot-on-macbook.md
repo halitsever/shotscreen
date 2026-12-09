@@ -34,7 +34,7 @@ Press <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>4</kbd>, then <kbd>Space</kbd>. T
 
 ## Every option: the Screenshot app
 
-<kbd>Shift</kbd> <kbd>Command</kbd> <kbd>5</kbd> opens a toolbar at the bottom of the screen with buttons for the whole screen, a window or a selected portion, and an **Options** menu for the timer, the save location and the floating thumbnail. It also records the screen; for that, see Avora's guide to [screen recording on a Mac](https://projects.halit.org/avora-screen-recorder/blog/how-to-screen-record-on-mac).
+<kbd>Shift</kbd> <kbd>Command</kbd> <kbd>5</kbd> opens a toolbar at the bottom of the screen with buttons for the whole screen, a window or a selected portion, and an **Options** menu for the timer, the [save location](/blog/where-do-screenshots-go-on-mac) and the floating thumbnail. It also records the screen, and recordings are saved to the same place; for that, see Avora's guide to [screen recording on a Mac](https://projects.halit.org/avora-screen-recorder/blog/how-to-screen-record-on-mac).
 
 ## MacBook Pro with a Touch Bar
 
