@@ -36,6 +36,12 @@ function faqJsonLd(faq: { q: string; a: string }[]) {
   };
 }
 
+/** Blog posts carry their own cover from docs/public/blog/covers, every other page the site card. */
+function coverOf(url: string) {
+  const slug = url.match(/\/blog\/([^/]+?)(?:\.html)?$/)?.[1];
+  return slug ? `${site}blog/covers/${slug}.jpg` : `${site}og.png`;
+}
+
 /** BlogPosting, breadcrumbs and, when the post shows an FAQ, FAQPage data for a blog post. */
 function postJsonLd(fm: Record<string, any>, url: string) {
   const person = { ...author, url: "https://halit.org" };
@@ -49,7 +55,7 @@ function postJsonLd(fm: Record<string, any>, url: string) {
       datePublished: fm.date,
       dateModified: fm.updated ?? fm.date,
       inLanguage: "en",
-      image: `${site}og.png`,
+      image: coverOf(url),
       keywords: fm.keyword,
       author: person,
       publisher: person,
@@ -80,9 +86,6 @@ export default defineConfig({
     /** Cloudflare Web Analytics, one token for every page on projects.halit.org. */
     ["script", { defer: "", src: "https://static.cloudflareinsights.com/beacon.min.js", "data-cf-beacon": '{"token": "dd7e54d3f48841c187d72d9dbb92a6b6"}' }],
     ["meta", { property: "og:site_name", content: "Shotscreen Browser" }],
-    ["meta", { property: "og:image", content: `${site}og.png` }],
-    ["meta", { property: "og:image:width", content: "1280" }],
-    ["meta", { property: "og:image:height", content: "640" }],
     ["meta", { name: "twitter:card", content: "summary_large_image" }],
     ["script", { type: "application/ld+json" }, JSON.stringify(jsonLd)],
   ],
@@ -102,6 +105,9 @@ export default defineConfig({
       ["meta", { property: "og:url", content: url }],
       ["meta", { property: "og:title", content: title }],
       ["meta", { property: "og:description", content: pageData.frontmatter.description ?? description }],
+      ["meta", { property: "og:image", content: coverOf(url) }],
+      ["meta", { property: "og:image:width", content: "1280" }],
+      ["meta", { property: "og:image:height", content: coverOf(url).endsWith(".jpg") ? "720" : "640" }],
     );
   },
   markdown: {
