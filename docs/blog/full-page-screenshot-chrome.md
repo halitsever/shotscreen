@@ -43,7 +43,7 @@ The Command Menu has four:
 2. Pick a device from the list, or type a width and height.
 3. Open the toolbar's three-dot menu and choose **Capture full size screenshot**.
 
-The image comes out at the device pixel ratio shown in the toolbar, so an iPhone preset with a ratio of 3 gives three times as many pixels as the CSS width. The [high-resolution guide](/blog/higher-resolution-screenshot-mac) explains why that matters.
+The image comes out at the device pixel ratio shown in the toolbar, so an iPhone preset with a ratio of 3 gives three times as many pixels as the CSS width. The [high-resolution guide](/blog/higher-resolution-screenshot-mac) explains why that matters. If the site still shows its desktop layout, it picks the version from the user agent; the [mobile version guide](/blog/view-mobile-version-of-website) covers that case.
 
 ## Pitfalls
 
