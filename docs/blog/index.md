@@ -56,9 +56,9 @@ Mac screenshot shortcuts doing nothing, or screenshots that never show up? Check
 
 Delete one screenshot from its thumbnail or Finder, remove every screenshot at once with a Finder search, and stop new ones piling up on the desktop.
 
-## [See how a website looks on a phone, from your Mac](/blog/view-mobile-version-of-website)
+## [View the mobile version of a website on PC or Mac](/blog/view-mobile-version-of-website)
 
-View the mobile version of a website on a computer with Chrome, Safari or Firefox developer tools or Shotscreen's iPhone presets, and what each misses.
+See a website's mobile version on a PC or Mac: device mode keys for Chrome, Edge, Firefox and Safari, and what to do when the desktop site still loads.
 
 ## [Taking a screenshot on a MacBook, step by step](/blog/how-to-screenshot-on-macbook)
 

@@ -143,7 +143,7 @@ export default defineConfig({
             { text: "Copy and paste a screenshot", link: "/blog/copy-paste-screenshot-mac" },
             { text: "Screenshot not working", link: "/blog/screenshot-not-working-mac" },
             { text: "Delete screenshots", link: "/blog/delete-screenshots-mac" },
-            { text: "Mobile version of a website", link: "/blog/view-mobile-version-of-website" },
+            { text: "Mobile version of a website on PC or Mac", link: "/blog/view-mobile-version-of-website" },
             { text: "Screenshot on a MacBook", link: "/blog/how-to-screenshot-on-macbook" },
           ],
         },
