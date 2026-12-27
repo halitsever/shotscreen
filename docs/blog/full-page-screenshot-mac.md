@@ -1,18 +1,28 @@
 ---
-title: "How to Take a Full Page Screenshot on Mac"
+title: "Scrolling Screenshot on Mac: Safari, Chrome and Any App"
 titleTemplate: false
-description: "Take a full page screenshot on Mac in Safari, Chrome or Firefox with no extension, or in one step with a frameless browser, and what goes wrong on long pages."
-headline: "Full page screenshots on a Mac in Safari, Chrome and Firefox"
+description: "Take a scrolling screenshot on Mac: save a full page from Safari, Chrome or Firefox, capture chats and other apps, and avoid Chrome's 16,384 px limit."
+headline: "Scrolling screenshot on a Mac: capture a full page"
 date: "2026-11-28"
-keyword: "how to take a full page screenshot on mac"
-faq: [{"q": "Can a Mac take a scrolling screenshot?", "a": "Not with the built-in Screenshot app. Use Safari's Web Inspector, Chrome DevTools, Firefox's Take Screenshot or an app such as Shotscreen Browser."}, {"q": "Where does Chrome save a full size screenshot?", "a": "In your Downloads folder, as a PNG named after the page."}]
+updated: "2026-12-27"
+keyword: "scrolling screenshot mac"
+faq: [{"q": "Can a Mac take a scrolling screenshot?", "a": "Not with the built-in Screenshot app. For a web page, use Safari's Save As with the PNG format, Chrome DevTools or Firefox's Take Screenshot. For a chat or another app, use an app with scrolling capture such as Shottr."}, {"q": "Why does my long Chrome screenshot repeat the top of the page?", "a": "Chrome's capture stops at 16,384 pixels in height and then starts again from the top. On a Retina display that is 8,192 pixels of page. Capturing on a display without Retina scaling gets twice as far. Beyond that, save the page as a PDF or capture it in parts."}, {"q": "How do I screenshot a whole chat on a Mac?", "a": "Messages and other apps have no full page option. Use an app that scrolls the window and joins the parts, such as Shottr, or choose File, Print and Save as PDF where the app offers it."}, {"q": "Where does Chrome save a full size screenshot?", "a": "In your Downloads folder, as a PNG named after the page."}]
 ---
 
-# Full page screenshots on a Mac in Safari, Chrome and Firefox
+# Scrolling screenshot on a Mac: capture a full page
 
-<p class="post-meta">By <a href="https://halit.org">Halit Sever</a> · <time datetime="2026-11-28">28 November 2026</time></p>
+<p class="post-meta">By <a href="https://halit.org">Halit Sever</a> · <time datetime="2026-11-28">28 November 2026</time>, updated <time datetime="2026-12-27">27 December 2026</time></p>
 
-<p class="lead">The Mac screenshot shortcuts capture what is on screen, so a long web page needs another tool. Every major browser on the Mac can capture a full page without an extension. Here is how in Safari, Chrome and Firefox, and in a browser built for screenshots.</p>
+<p class="lead">macOS has no scrolling screenshot shortcut. For a web page you do not need one: Safari, Chrome and Firefox can each save the whole page, top to bottom, with nothing to install. For a chat or any other app, you need a capture tool that scrolls for you.</p>
+
+| What you capture | Use | You get |
+| --- | --- | --- |
+| Web page, quickest | Firefox: Take Screenshot | PNG or copy |
+| Web page in Safari | Save As, PNG | PNG |
+| Web page in Chrome | DevTools command | PNG, up to a height limit |
+| Clean page, no cookie banner | [Shotscreen Browser](/) | PNG |
+| Chat or any other app | Shottr | PNG |
+| Document | Print, Save as PDF | PDF |
 
 ## The built-in tool captures the screen only
 
@@ -20,7 +30,15 @@ The Screenshot app (<kbd>Shift</kbd> <kbd>Command</kbd> <kbd>5</kbd>) offers the
 
 ## Safari
 
-Safari's Web Inspector can capture a whole page as an image.
+In Safari 26 and later:
+
+1. Scroll to the bottom of the page once, so every image loads.
+2. Choose **File › Save As**.
+3. Set **Format** to **PNG** and save.
+
+[The Eclectic Light Company](https://eclecticlight.co/2025/11/17/how-to-save-web-pages-using-safari/) compared Safari's formats and got a 43.5 MB PNG from one page, so expect a big file.
+
+If PNG is not in the Format menu, Safari's Web Inspector does the same job.
 
 1. Turn on the developer tools once: **Safari › Settings › Advanced**, then tick **Show features for web developers** (called **Show Develop menu in menu bar** in older versions).
 2. Open the page and press <kbd>Option</kbd> <kbd>Command</kbd> <kbd>I</kbd> to open Web Inspector.
@@ -35,11 +53,32 @@ For a document rather than an image, **File › Export as PDF** saves the page a
 2. Press <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>P</kbd> to open the Command Menu.
 3. Type `screenshot` and choose **Capture full size screenshot**.
 
-The PNG goes to your Downloads folder. The [Chrome guide](/blog/full-page-screenshot-chrome) has more detail, including how to capture at a phone's size.
+The PNG goes to your Downloads folder. On a very long page, check the lower part of the image, because of the limit below. The [Chrome guide](/blog/full-page-screenshot-chrome) has more detail, including how to capture at a phone's size.
 
 ## Firefox
 
 Right-click an empty part of the page, choose **Take Screenshot**, then **Save full page**. You can download the image or copy it.
+
+## Chrome repeats the page after 16,384 pixels
+
+We captured striped test pages of different heights with Chrome 159 on a Mac, using the DevTools capture command, and looked for the first stripe that was wrong.
+
+| Display | Page height | Result |
+| --- | --- | --- |
+| Retina (2x) | 8,000 px | complete |
+| Retina (2x) | 9,000 px | starts over at 8,190 px |
+| Standard (1x) | 16,000 px | complete |
+| Standard (1x) | 17,000 px | starts over at 16,380 px |
+
+The image had the right height every time, but past 16,384 image pixels it showed the top of the page again. A Retina display uses two image pixels per page pixel, so the limit comes at half the height. Nothing warns you. Moving the Chrome window to a display without Retina scaling gets you twice as far. Beyond that, save the page as a PDF or capture it in parts. We tested Chrome only, so scroll through a very long image from any tool before you send it.
+
+## Chats, documents and other apps
+
+Browsers can only capture web pages. For a long Messages thread, a Slack channel or a settings window:
+
+- **A scrolling capture app.** [Shottr](https://shottr.cc/) scrolls any window and joins the parts into one image. It needs macOS 12 or later.
+- **Print to PDF.** In an app that can print, choose **File › Print**, then **Save as PDF** from the PDF menu. You get the whole document with text you can select, split into pages.
+- **Several normal screenshots.** For two or three screens, <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>4</kbd> with a little overlap is often quicker than either.
 
 ## Things that go wrong on long pages
 
@@ -62,7 +101,15 @@ Set the width with a viewport preset, from iPhone 15 (393 px) to Ultrawide (1920
 
 ### Can a Mac take a scrolling screenshot?
 
-Not with the built-in Screenshot app. Use Safari's Web Inspector, Chrome DevTools, Firefox's Take Screenshot or an app such as Shotscreen Browser.
+Not with the built-in Screenshot app. For a web page, use Safari's Save As with the PNG format, Chrome DevTools or Firefox's Take Screenshot. For a chat or another app, use an app with scrolling capture such as Shottr.
+
+### Why does my long Chrome screenshot repeat the top of the page?
+
+Chrome's capture stops at 16,384 pixels in height and then starts again from the top. On a Retina display that is 8,192 pixels of page. Capturing on a display without Retina scaling gets twice as far. Beyond that, save the page as a PDF or capture it in parts.
+
+### How do I screenshot a whole chat on a Mac?
+
+Messages and other apps have no full page option. Use an app that scrolls the window and joins the parts, such as Shottr, or choose File, Print and Save as PDF where the app offers it.
 
 ### Where does Chrome save a full size screenshot?
 

@@ -134,7 +134,7 @@ export default defineConfig({
             { text: "Mac screenshot shortcuts", link: "/blog/mac-screenshot-shortcuts" },
             { text: "Where screenshots go", link: "/blog/where-do-screenshots-go-on-mac" },
             { text: "Crop a screenshot", link: "/blog/how-to-crop-a-screenshot-on-mac" },
-            { text: "Full page screenshot on Mac", link: "/blog/full-page-screenshot-mac" },
+            { text: "Scrolling screenshot on Mac", link: "/blog/full-page-screenshot-mac" },
             { text: "Full page screenshot in Chrome", link: "/blog/full-page-screenshot-chrome" },
             { text: "Higher resolution screenshots", link: "/blog/higher-resolution-screenshot-mac" },
             { text: "Print screen on a Mac", link: "/blog/print-screen-on-mac" },
