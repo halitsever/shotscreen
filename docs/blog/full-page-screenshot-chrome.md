@@ -4,13 +4,14 @@ titleTemplate: false
 description: "Chrome can take a full page screenshot with no extension: DevTools has Capture full size screenshot. Steps for Mac and Windows, phone sizes and pitfalls."
 headline: "Chrome's built-in full page screenshot, no extension needed"
 date: "2026-11-28"
+updated: "2026-12-27"
 keyword: "full page screenshot chrome"
-faq: [{"q": "Does Chrome have a full page screenshot?", "a": "Yes. Open DevTools, press Command-Shift-P (Ctrl-Shift-P on Windows), type screenshot and choose Capture full size screenshot."}, {"q": "Why is part of my Chrome full page screenshot blank?", "a": "The page loads some images only when you scroll to them. Scroll to the bottom and back before capturing."}]
+faq: [{"q": "Does Chrome have a full page screenshot?", "a": "Yes. Open DevTools, press Command-Shift-P (Ctrl-Shift-P on Windows), type screenshot and choose Capture full size screenshot."}, {"q": "Why is part of my Chrome full page screenshot blank?", "a": "The page loads some images only when you scroll to them. Scroll to the bottom and back before capturing."}, {"q": "Why does my Chrome screenshot repeat the top of the page?", "a": "The page is taller than Chrome can capture in one image. In our test it started over after 16,384 image pixels, or 8,192 page pixels on a Retina display. A display without Retina scaling gets twice as far. Beyond that, save the page as a PDF."}]
 ---
 
 # Chrome's built-in full page screenshot, no extension needed
 
-<p class="post-meta">By <a href="https://halit.org">Halit Sever</a> · <time datetime="2026-11-28">28 November 2026</time></p>
+<p class="post-meta">By <a href="https://halit.org">Halit Sever</a> · <time datetime="2026-11-28">28 November 2026</time>, updated <time datetime="2026-12-27">27 December 2026</time></p>
 
 <p class="lead">Chrome has a full page screenshot built in. It is just not in the main menu: it lives in DevTools, the developer panel every copy of Chrome ships with. No extension, no sign-in, and no access to your browsing given to a third party.</p>
 
@@ -47,6 +48,7 @@ The image comes out at the device pixel ratio shown in the toolbar, so an iPhone
 
 ## Pitfalls
 
+- **Very long pages repeat.** In our test on a Mac, the image started over from the top after 16,384 pixels, which is 8,192 pixels of page on a Retina display. [The measurements](/blog/full-page-screenshot-mac#chrome-repeats-the-page-after-16-384-pixels) and what to use instead.
 - **Lazy-loaded images** stay empty if you never scrolled to them. Scroll to the bottom and back up first.
 - **Fixed headers** may appear in the middle or be cut off, depending on how the page builds them.
 - **Cookie banners** are part of the page and are captured too. Close them before capturing.
@@ -66,9 +68,13 @@ Yes. Open DevTools, press Command-Shift-P (Ctrl-Shift-P on Windows), type screen
 
 The page loads some images only when you scroll to them. Scroll to the bottom and back before capturing.
 
+### Why does my Chrome screenshot repeat the top of the page?
+
+The page is taller than Chrome can capture in one image. In our test it started over after 16,384 image pixels, or 8,192 page pixels on a Retina display. A display without Retina scaling gets twice as far. Beyond that, save the page as a PDF.
+
 ## Related posts
 
-- [How to take a full page screenshot on Mac](/blog/full-page-screenshot-mac)
+- [Scrolling screenshot on a Mac](/blog/full-page-screenshot-mac)
 - [How to get a higher resolution screenshot on Mac](/blog/higher-resolution-screenshot-mac)
 - [Can a website detect screenshots?](/blog/can-a-website-detect-screenshots)
 - [All posts](/blog/)

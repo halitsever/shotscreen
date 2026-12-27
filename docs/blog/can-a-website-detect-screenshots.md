@@ -57,6 +57,6 @@ Sometimes. Extensions that scroll, resize or modify the page while capturing mak
 ## Related posts
 
 - [Mac screenshot shortcuts: every key combo](/blog/mac-screenshot-shortcuts)
-- [How to take a full page screenshot on Mac](/blog/full-page-screenshot-mac)
+- [Scrolling screenshot on a Mac](/blog/full-page-screenshot-mac)
 - [Full page screenshot in Chrome without an extension](/blog/full-page-screenshot-chrome)
 - [All posts](/blog/)

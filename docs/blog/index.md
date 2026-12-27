@@ -20,9 +20,9 @@ Where do screenshots go on Mac? To the desktop by default, screen recordings too
 
 Crop a screenshot on Mac with the floating thumbnail, with Preview and Command-K, or in Photos. Plus how to skip cropping by capturing the right area first.
 
-## [How to take a full page screenshot on Mac](/blog/full-page-screenshot-mac)
+## [Scrolling screenshot on a Mac](/blog/full-page-screenshot-mac)
 
-Take a full page screenshot on Mac in Safari, Chrome or Firefox with no extension, or in one step with a frameless browser, and what goes wrong on long pages.
+Save a full page from Safari, Chrome or Firefox, capture chats and other apps, and avoid the height where Chrome starts repeating the page.
 
 ## [Full page screenshot in Chrome without an extension](/blog/full-page-screenshot-chrome)
 
