@@ -40,6 +40,8 @@ On a PC keyboard connected to a Mac, or a keyboard with spare function keys, you
 2. Choose **Screenshots**.
 3. Double-click the shortcut next to an action, such as **Copy picture of screen to the clipboard**, and press the key you want, for example F13.
 
+The other keys on a PC keyboard are matched in [Mac screenshot with a Windows keyboard](/blog/mac-screenshot-shortcuts#mac-screenshot-with-a-windows-keyboard).
+
 ## How to print a screenshot on Mac
 
 1. Double-click the screenshot to open it in Preview.

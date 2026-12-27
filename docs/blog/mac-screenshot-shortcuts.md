@@ -1,22 +1,31 @@
 ---
 title: "Mac Screenshot Shortcuts: Every macOS Shortcut Key"
 titleTemplate: false
-description: "Every Mac screenshot shortcut in one table: Shift-Command-3, 4, 5 and 6, windows and menus, the clipboard, the Snipping Tool match and how to change the keys."
+description: "Every Mac screenshot shortcut in one table, with a key finder for Apple and Windows keyboards: full screen, area, window, clipboard and how to change the keys."
 headline: "Every Mac screenshot shortcut, and what each one captures"
 date: "2026-11-28"
+updated: "2026-12-27"
 keyword: "mac screenshot shortcut"
-faq: [{"q": "What is the shortcut for a screenshot on a Mac?", "a": "Shift-Command-3 captures the entire screen, Shift-Command-4 a selected area, and Shift-Command-5 opens the Screenshot app. Add Control to copy to the clipboard instead."}, {"q": "How do I screenshot only one window on a Mac?", "a": "Press Shift-Command-4, then Space, then click the window. Hold Option while clicking to leave out the window's shadow."}, {"q": "What is the Snipping Tool shortcut on a Mac?", "a": "There is no Snipping Tool on a Mac. Shift-Command-4 works like a rectangle snip, Control-Shift-Command-4 copies the area to the clipboard, and Shift-Command-5 opens the Screenshot app, the closest match to the Snipping Tool overlay."}, {"q": "Where do Mac screenshots go?", "a": "To the desktop by default, as PNG files whose names start with Screenshot and include the date and time. Change the folder in the Screenshot app under Options."}, {"q": "Can I change the Mac screenshot shortcut?", "a": "Yes. Go to System Settings, Keyboard, Keyboard Shortcuts, Screenshots and set new keys for each action."}]
+faq: [{"q": "What is the shortcut for a screenshot on a Mac?", "a": "Shift-Command-3 captures the entire screen, Shift-Command-4 a selected area, and Shift-Command-5 opens the Screenshot app. Add Control to copy to the clipboard instead."}, {"q": "How do I screenshot only one window on a Mac?", "a": "Press Shift-Command-4, then Space, then click the window. Hold Option while clicking to leave out the window's shadow."}, {"q": "What is the Snipping Tool shortcut on a Mac?", "a": "There is no Snipping Tool on a Mac. Shift-Command-4 works like a rectangle snip, Control-Shift-Command-4 copies the area to the clipboard, and Shift-Command-5 opens the Screenshot app, the closest match to the Snipping Tool overlay."}, {"q": "Where do Mac screenshots go?", "a": "To the desktop by default, as PNG files whose names start with Screenshot and include the date and time. Change the folder in the Screenshot app under Options."}, {"q": "Can I change the Mac screenshot shortcut?", "a": "Yes. Go to System Settings, Keyboard, Keyboard Shortcuts, Screenshots and set new keys for each action."}, {"q": "How do I take a screenshot on a Mac with a Windows keyboard?", "a": "Press the Windows key, Shift and 3 for the entire screen, or the Windows key, Shift and 4 for an area. The Windows key works as Command and Alt works as Option. Add Ctrl to copy instead of saving."}]
 ---
+
+<script setup>
+import ShortcutFinder from "../.vitepress/components/ShortcutFinder.vue";
+</script>
 
 # Every Mac screenshot shortcut, and what each one captures
 
-<p class="post-meta">By <a href="https://halit.org">Halit Sever</a> · <time datetime="2026-11-28">28 November 2026</time></p>
+<p class="post-meta">By <a href="https://halit.org">Halit Sever</a> · <time datetime="2026-11-28">28 November 2026</time> · Updated <time datetime="2026-12-27">27 December 2026</time></p>
 
 <p class="lead">A Mac has no Print Screen key. Screenshots come from three key combinations built on Shift and Command, plus a fourth that opens the Screenshot app. Add Control to any of them and the image goes to the clipboard instead of a file.</p>
 
+Pick your keyboard and what you want to capture, and the finder shows the keys:
+
+<ShortcutFinder />
+
 ## macOS screenshot shortcut keys
 
-Every screen capture hotkey on a Mac starts with <kbd>Shift</kbd> and <kbd>Command</kbd>. On a keyboard made for Windows PCs, the Windows logo key takes the place of Command.
+Every screen capture hotkey on a Mac starts with <kbd>Shift</kbd> and <kbd>Command</kbd>. On a [Windows keyboard](#mac-screenshot-with-a-windows-keyboard), the Windows logo key takes the place of Command.
 
 | Shortcut | What it captures | Where it goes |
 | --- | --- | --- |
@@ -76,6 +85,26 @@ On supported Mac models with macOS Tahoe 26 or later, Options also has **Capture
 
 Hold <kbd>Control</kbd> with any shortcut: <kbd>Control</kbd> <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>3</kbd> copies the whole screen, <kbd>Control</kbd> <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>4</kbd> copies a selection. Nothing lands on the desktop. Paste with <kbd>Command</kbd> <kbd>V</kbd> into a chat, an email or a document. This is the closest match to the Print Screen key on Windows. If you forgot Control, Control-click the floating thumbnail and choose **Save to Clipboard**.
 
+## Mac screenshot with a Windows keyboard
+
+A PC keyboard works with every shortcut on this page. Only the names on the keys differ: Apple's [shortcut list](https://support.apple.com/en-us/102650) puts the Windows logo key in the place of Command, and <kbd>Alt</kbd> in the place of Option.
+
+| Capture | Keys on a Windows keyboard |
+| --- | --- |
+| Entire screen | <kbd>Windows</kbd> <kbd>Shift</kbd> <kbd>3</kbd> |
+| Selected area | <kbd>Windows</kbd> <kbd>Shift</kbd> <kbd>4</kbd>, then drag |
+| One window | <kbd>Windows</kbd> <kbd>Shift</kbd> <kbd>4</kbd>, then <kbd>Space</kbd>, then click |
+| Screenshot app | <kbd>Windows</kbd> <kbd>Shift</kbd> <kbd>5</kbd> |
+| Entire screen to the clipboard | <kbd>Ctrl</kbd> <kbd>Windows</kbd> <kbd>Shift</kbd> <kbd>3</kbd> |
+
+Paste with <kbd>Windows</kbd> <kbd>V</kbd>, not <kbd>Ctrl</kbd> <kbd>V</kbd>.
+
+If nothing happens, check these:
+
+- **The keyboard's own switch.** Some keyboards have a Mac and a Windows mode, which swaps the two keys next to the space bar.
+- **Modifier keys.** In **System Settings › Keyboard › Keyboard Shortcuts › Modifier Keys**, choose the keyboard at the top and see which key acts as Command. You can also swap Command and Option there, so the key next to the space bar is Command, as on a Mac.
+- **Print Screen.** The key takes no screenshot on a Mac by default. It usually registers as F13, so you can give it a job: open **Keyboard Shortcuts › Screenshots**, double-click the shortcut next to an action and press <kbd>PrtScn</kbd>.
+
 ## The Snipping Tool shortcut on Mac
 
 People coming from Windows look for <kbd>Windows</kbd> <kbd>Shift</kbd> <kbd>S</kbd>. A Mac has no Snipping Tool, but <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>4</kbd> does the rectangle snip, <kbd>Control</kbd> <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>4</kbd> sends it to the clipboard, and <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>5</kbd> is the closest thing to the Snipping Tool overlay. Each Snipping Tool mode is matched to its Mac equivalent in the guide to the [shortcut for Snipping Tool on Mac](/blog/snipping-tool-mac).
@@ -114,10 +143,15 @@ To the desktop by default, as PNG files whose names start with Screenshot and in
 
 Yes. Go to System Settings, Keyboard, Keyboard Shortcuts, Screenshots and set new keys for each action.
 
+### How do I take a screenshot on a Mac with a Windows keyboard?
+
+Press the Windows key, Shift and 3 for the entire screen, or the Windows key, Shift and 4 for an area. The Windows key works as Command and Alt works as Option. Add Ctrl to copy instead of saving.
+
 ## Related posts
 
 - [Where do screenshots go on Mac?](/blog/where-do-screenshots-go-on-mac)
 - [Is there a Snipping Tool on Mac?](/blog/snipping-tool-mac)
+- [How to print screen on a Mac](/blog/print-screen-on-mac)
 - [Copy a screenshot on Mac and paste it anywhere](/blog/copy-paste-screenshot-mac)
 - [Mac screenshot not working](/blog/screenshot-not-working-mac)
 - [All posts](/blog/)
