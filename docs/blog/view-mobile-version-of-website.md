@@ -1,19 +1,32 @@
 ---
-title: "How to View the Mobile Version of a Website on PC or Mac"
+title: "View the Mobile Version of a Website on PC or Mac, Online"
 titleTemplate: false
-description: "See a website's mobile version on a PC or Mac: device mode keys for Chrome, Edge, Firefox and Safari, and what to do when the desktop site still loads."
-headline: "See how a website looks on a phone, from your computer"
+description: "Type an address to open a site in a phone-size window, or use the built-in mobile view in Chrome, Edge, Firefox and Safari. Plus fixes for stubborn sites."
+headline: "View the mobile version of a website on your computer"
 date: "2026-11-28"
-updated: "2026-12-10"
+updated: "2026-12-27"
 keyword: "view mobile version of website"
-faq: [{"q": "How do I see the mobile version of a website on my computer?", "a": "Open the browser's developer tools and turn on the device or responsive mode, then pick a phone and reload. In Chrome and Edge press F12 and then Ctrl-Shift-M (Option-Command-I and Shift-Command-M on a Mac). In Firefox press Ctrl-Shift-M (Command-Option-M on a Mac). In Safari choose Develop › Enter Responsive Design Mode (Control-Command-R)."}, {"q": "Is there a shortcut for mobile view in Chrome?", "a": "Yes. With DevTools open and focused, Ctrl-Shift-M on Windows and Linux or Shift-Command-M on a Mac turns the device toolbar on and off. DevTools itself opens with F12 or Ctrl-Shift-I, or Option-Command-I on a Mac."}, {"q": "Why does the site still show the desktop version?", "a": "Some sites choose the mobile page on the server from the user agent. A narrow window or Safari's size presets keep your desktop user agent. Pick a phone from Chrome's or Firefox's device list, or set the user agent by hand, and reload the page."}, {"q": "Can I take a screenshot of the mobile view?", "a": "Yes. Chrome's device toolbar has Capture screenshot in its More options menu, Firefox has a camera button, and Shotscreen saves a PNG at the chosen phone size."}, {"q": "What happened to Google's Mobile-Friendly Test?", "a": "Google retired it in December 2023, and its old address now redirects to the Lighthouse documentation. Lighthouse runs inside Chrome DevTools and checks a page with mobile settings by default."}]
+faq: [{"q": "Can I view the mobile version of a website online, without developer tools?", "a": "Yes. The viewer at the top of this page opens any address in a window as wide as a phone. It changes the size, not the device your browser reports, so a few sites still send their desktop page."}, {"q": "How do I see the mobile version of a website on my computer?", "a": "Open the browser's developer tools and turn on the device or responsive mode, then pick a phone and reload. In Chrome and Edge press F12 and then Ctrl-Shift-M (Option-Command-I and Shift-Command-M on a Mac). In Firefox press Ctrl-Shift-M (Command-Option-M on a Mac). In Safari choose Develop › Enter Responsive Design Mode (Control-Command-R)."}, {"q": "Is there a shortcut for mobile view in Chrome?", "a": "Yes. With DevTools open and focused, Ctrl-Shift-M on Windows and Linux or Shift-Command-M on a Mac turns the device toolbar on and off. DevTools itself opens with F12 or Ctrl-Shift-I, or Option-Command-I on a Mac."}, {"q": "Why does the site still show the desktop version?", "a": "Some sites choose the mobile page on the server from the user agent. A narrow window or Safari's size presets keep your desktop user agent. Pick a phone from Chrome's or Firefox's device list, or set the user agent by hand, and reload the page."}, {"q": "Can I take a screenshot of the mobile view?", "a": "Yes. Chrome's device toolbar has Capture screenshot in its More options menu, Firefox has a camera button, and Shotscreen saves a PNG at the chosen phone size."}, {"q": "What happened to Google's Mobile-Friendly Test?", "a": "Google retired it in December 2023, and its old address now redirects to the Lighthouse documentation. Lighthouse runs inside Chrome DevTools and checks a page with mobile settings by default."}]
 ---
 
-# See how a website looks on a phone, from your computer
+<script setup>
+import MobileViewer from "../.vitepress/components/MobileViewer.vue";
+</script>
 
-<p class="post-meta">By <a href="https://halit.org">Halit Sever</a> · <time datetime="2026-11-28">28 November 2026</time> · Updated <time datetime="2026-12-10">10 December 2026</time></p>
+# View the mobile version of a website on your computer
 
-<p class="lead">To view the mobile version of a website on a PC, press <kbd>F12</kbd> in Chrome or Edge, then <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>M</kbd>, pick a phone from the list at the top and reload the page. On a Mac the keys are <kbd>Option</kbd> <kbd>Command</kbd> <kbd>I</kbd> and then <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>M</kbd>. Firefox and Safari have the same kind of mode, and each can take a screenshot of the result.</p>
+<p class="post-meta">By <a href="https://halit.org">Halit Sever</a> · <time datetime="2026-11-28">28 November 2026</time> · Updated <time datetime="2026-12-27">27 December 2026</time></p>
+
+<p class="lead">Type an address below and the site opens at the size of a phone screen. Most sites then switch to their mobile version by themselves.</p>
+
+<MobileViewer />
+
+The address goes straight from your browser to the site, we don't see it. A test server on your own computer works too, for example `localhost:3000`. Your browser still introduces itself as a computer, so for sites that decide by device use the built-in mode below.
+
+## The built-in way: device mode
+
+To view the mobile version of a website on a PC, press <kbd>F12</kbd> in Chrome or Edge, then <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>M</kbd>, pick a phone from the list at the top and reload the page. On a Mac the keys are <kbd>Option</kbd> <kbd>Command</kbd> <kbd>I</kbd> and then <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>M</kbd>. Firefox and Safari have the same kind of mode, and each can take a screenshot of the result.
+
 
 ## Shortcuts by browser
 
@@ -84,6 +97,10 @@ For a final check, open the site on an actual phone.
 Like Safari's presets, it changes the viewport size, not the user agent, so it shows what a site's responsive CSS does at that width. Press <kbd>Command</kbd> <kbd>Shift</kbd> <kbd>S</kbd> to save a PNG of the visible area or, in Full Page mode, of the whole scroll height. On a Retina display the image has the display's pixel density, which is why the dock shows **PNG @2×**.
 
 ## FAQ
+
+### Can I view the mobile version of a website online, without developer tools?
+
+Yes. The viewer at the top of this page opens any address in a window as wide as a phone. It changes the size, not the device your browser reports, so a few sites still send their desktop page.
 
 ### How do I see the mobile version of a website on my computer?
 
