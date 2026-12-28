@@ -16,9 +16,9 @@ Every Mac screenshot shortcut in one table: Shift-Command-3, 4 and 5, window cap
 
 Where do screenshots go on Mac? To the desktop by default, screen recordings too. How to find them, change the save folder, and fix a missing one.
 
-## [How to crop a screenshot on Mac](/blog/how-to-crop-a-screenshot-on-mac)
+## [How to crop a screenshot on Mac, here or in Preview](/blog/how-to-crop-a-screenshot-on-mac)
 
-Crop a screenshot on Mac with the floating thumbnail, with Preview and Command-K, or in Photos. Plus how to skip cropping by capturing the right area first.
+Crop a screenshot on Mac: paste it here with Command V, drag a box and copy the result. Or use the thumbnail, Preview with Command K, or Photos.
 
 ## [Scrolling screenshot on a Mac](/blog/full-page-screenshot-mac)
 
