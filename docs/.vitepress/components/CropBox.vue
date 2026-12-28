@@ -1,11 +1,16 @@
 <script setup>
 import { computed, onBeforeUnmount, onMounted, ref } from "vue";
-import { boxFrom, centred, grab, move } from "./crop.js";
+import { around, boxFrom, centred, clamp, grab, move } from "./crop.js";
+
+/** With `snip` the box can also cut along a line drawn by hand. */
+const props = defineProps({ snip: Boolean });
 
 const src = ref("");
 const image = ref(null);
 const box = ref(null);
 const ratio = ref(0);
+const byHand = ref(props.snip);
+const line = ref([]);
 const error = ref("");
 const done = ref("");
 const over = ref(false);
@@ -28,6 +33,7 @@ const frame = computed(() => {
   const i = image.value;
   return b && i ? { left: pct(b.x, i.w), top: pct(b.y, i.h), width: pct(b.w, i.w), height: pct(b.h, i.h) } : {};
 });
+const outline = computed(() => line.value.map((p) => `${p.x},${p.y}`).join(" "));
 const usable = computed(() => !!box.value && box.value.w > 0 && box.value.h > 0);
 
 async function load(file) {
@@ -50,6 +56,7 @@ async function load(file) {
   error.value = done.value = "";
   ratio.value = 0;
   box.value = null;
+  line.value = [];
 }
 
 function pick(e) {
@@ -99,9 +106,18 @@ function point(e) {
   return { x: ((e.clientX - r.left) / r.width) * image.value.w, y: ((e.clientY - r.top) / r.height) * image.value.h, scale: image.value.w / r.width };
 }
 
+const inside = (p) => ({ x: clamp(p.x, 0, image.value.w), y: clamp(p.y, 0, image.value.h) });
+
 function down(e) {
   if (e.button) return;
   const p = point(e);
+  if (byHand.value) {
+    drag = { hand: true, id: e.pointerId };
+    line.value = [inside(p)];
+    box.value = null;
+    done.value = "";
+    return stage.value.setPointerCapture(e.pointerId);
+  }
   const part = grab(box.value, p, (e.pointerType === "touch" ? 22 : 12) * p.scale);
   const b = box.value;
   if (part === "in") drag = { from: p, box: b };
@@ -115,11 +131,17 @@ function down(e) {
 function go(e) {
   if (!drag || e.pointerId !== drag.id) return;
   const p = point(e);
+  if (drag.hand) return line.value.push(inside(p));
   box.value = drag.corner ? boxFrom(drag.corner, p, image.value, ratio.value) : move(drag.box, p.x - drag.from.x, p.y - drag.from.y, image.value);
 }
 
 function up(e) {
   if (!drag || e.pointerId !== drag.id) return;
+  if (drag.hand) {
+    const b = around(line.value, image.value);
+    if (line.value.length > 2 && b.w > 1 && b.h > 1) box.value = b;
+    else line.value = [];
+  }
   /** A click without a drag keeps the box that was there. */
   if ("old" in drag && (!box.value || box.value.w < 2 || box.value.h < 2)) box.value = drag.old;
   drag = null;
@@ -127,7 +149,7 @@ function up(e) {
 
 function key(e) {
   const d = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key];
-  if (!d || !image.value) return;
+  if (!d || !image.value || byHand.value) return;
   e.preventDefault();
   done.value = "";
   const step = e.shiftKey ? 10 : 1;
@@ -136,6 +158,13 @@ function key(e) {
   box.value = e.altKey
     ? boxFrom({ x: b.x, y: b.y }, { x: Math.max(b.x + 1, b.x + b.w + d[0] * step), y: Math.max(b.y + 1, b.y + b.h + d[1] * step) }, image.value, 0)
     : move(b, d[0] * step, d[1] * step, image.value);
+}
+
+function hand(on) {
+  byHand.value = on;
+  box.value = null;
+  line.value = [];
+  done.value = "";
 }
 
 function shape(value) {
@@ -149,7 +178,13 @@ function cut() {
   const c = document.createElement("canvas");
   c.width = b.w;
   c.height = b.h;
-  c.getContext("2d").drawImage(picture.value, b.x, b.y, b.w, b.h, 0, 0, b.w, b.h);
+  const g = c.getContext("2d");
+  if (byHand.value) {
+    g.beginPath();
+    for (const p of line.value) g.lineTo(p.x - b.x, p.y - b.y);
+    g.clip();
+  }
+  g.drawImage(picture.value, b.x, b.y, b.w, b.h, 0, 0, b.w, b.h);
   return new Promise((resolve, reject) => c.toBlob((blob) => (blob ? resolve(blob) : reject(new Error("empty"))), "image/png"));
 }
 
@@ -168,7 +203,7 @@ async function save() {
   const url = URL.createObjectURL(await cut());
   const a = document.createElement("a");
   a.href = url;
-  a.download = `screenshot-${w}x${h}.png`;
+  a.download = `${byHand.value ? "snip" : "screenshot"}-${w}x${h}.png`;
   a.click();
   setTimeout(() => URL.revokeObjectURL(url), 10000);
   done.value = "Saved as a PNG. Your original file is unchanged.";
@@ -195,15 +230,24 @@ onBeforeUnmount(() => {
       </div>
     </div>
     <template v-else>
-      <div class="crop-row">
+      <div v-if="snip" class="crop-row">
+        <button type="button" class="crop-line" :aria-pressed="byHand" @click="hand(true)">Free-form</button>
+        <button type="button" class="crop-line" :aria-pressed="!byHand" @click="hand(false)">Rectangle</button>
+      </div>
+      <div v-else class="crop-row">
         <button v-for="[name, value] in ratios" :key="name" type="button" class="crop-line" :aria-pressed="ratio === value" @click="shape(value)">{{ name }}</button>
       </div>
       <div ref="stage" class="crop-stage" tabindex="0" role="group" aria-label="Crop area. Arrow keys move the box, Option with arrow keys resizes it." @pointerdown="down" @pointermove="go" @pointerup="up" @pointercancel="up" @keydown="key">
         <img ref="picture" :src="src" alt="Your screenshot" draggable="false" />
-        <div v-if="usable" class="crop-box" :style="frame"><i v-for="c in ['tl', 'tr', 'bl', 'br']" :key="c" :class="c"></i></div>
+        <svg v-if="line.length" class="crop-hand" :viewBox="`0 0 ${image.w} ${image.h}`" aria-hidden="true">
+          <path v-if="usable" fill-rule="evenodd" :d="`M0 0H${image.w}V${image.h}H0ZM${outline}Z`" />
+          <polyline :points="outline" />
+        </svg>
+        <div v-else-if="usable" class="crop-box" :style="frame"><i v-for="c in ['tl', 'tr', 'bl', 'br']" :key="c" :class="c"></i></div>
       </div>
       <p class="crop-size" aria-live="polite">
-        <template v-if="usable">{{ box.w }} x {{ box.h }} pixels<template v-if="done">. {{ done }}</template></template>
+        <template v-if="usable">{{ box.w }} x {{ box.h }} pixels<template v-if="byHand">, transparent around your shape</template><template v-if="done">. {{ done }}</template></template>
+        <template v-else-if="byHand">Draw around the part you want to keep. Let go to close the shape.</template>
         <template v-else>Drag over the part you want to keep. The image is {{ image.w }} x {{ image.h }} pixels.</template>
       </p>
       <div class="crop-row">
@@ -237,6 +281,9 @@ onBeforeUnmount(() => {
 .crop-box .tr { left: 100%; top: 0; cursor: nesw-resize; }
 .crop-box .bl { left: 0; top: 100%; cursor: nesw-resize; }
 .crop-box .br { left: 100%; top: 100%; cursor: nwse-resize; }
+.crop-hand { position: absolute; inset: 0; width: 100%; height: 100%; }
+.crop-hand path { fill: rgb(0 0 0 / 0.5); }
+.crop-hand polyline { fill: none; stroke: #fff; stroke-width: 2; vector-effect: non-scaling-stroke; }
 .crop-size { margin: 12px 0; font-size: 15px; font-variant-numeric: tabular-nums; }
 .crop-error { margin: 12px 0 0; padding: 12px 14px; border-radius: 8px; background: var(--vp-c-danger-soft); }
 @media (max-width: 560px) { .crop { padding: 14px; } }
