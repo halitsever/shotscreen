@@ -40,9 +40,9 @@ There is no Print Screen key on a Mac. The shortcuts that replace it, what happe
 
 A website cannot see a screenshot you take with your operating system. What a page can notice (keys, focus, DevTools, page changes) and what it cannot.
 
-## [Is there a Snipping Tool on Mac?](/blog/snipping-tool-mac)
+## [Snipping Tool on Mac: the shortcuts, and a free-form snip](/blog/snipping-tool-mac)
 
-Macs have no Snipping Tool, but the built-in Screenshot app does the same jobs. Each Snipping Tool mode and shortcut, matched to its Mac equivalent.
+The Snipping Tool shortcut on a Mac is Shift Command 4, or Shift Command 5 for the full toolbar. The free-form snip is missing, so you can make one here.
 
 ## [Copy a screenshot on Mac and paste it anywhere](/blog/copy-paste-screenshot-mac)
 

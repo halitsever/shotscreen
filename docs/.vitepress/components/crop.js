@@ -40,3 +40,12 @@ export function grab(box, p, reach) {
   if (x && y) return y + x;
   return p.x > box.x && p.x < box.x + box.w && p.y > box.y && p.y < box.y + box.h ? "in" : "";
 }
+
+/** The smallest box around a drawn line. */
+export function around(points, image) {
+  const xs = points.map((p) => p.x);
+  const ys = points.map((p) => p.y);
+  const x = clamp(Math.floor(Math.min(...xs)), 0, image.w);
+  const y = clamp(Math.floor(Math.min(...ys)), 0, image.h);
+  return { x, y, w: clamp(Math.ceil(Math.max(...xs)), 0, image.w) - x, h: clamp(Math.ceil(Math.max(...ys)), 0, image.h) - y };
+}

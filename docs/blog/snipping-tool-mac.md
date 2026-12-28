@@ -1,24 +1,25 @@
 ---
-title: "Snipping Tool for Mac: The Built-in Equivalent"
+title: "Snipping Tool for Mac: Shortcuts and Free-form Snip"
 titleTemplate: false
-description: "Macs have no Snipping Tool, but the built-in Screenshot app does the same jobs. Each Snipping Tool mode and shortcut, matched to its Mac equivalent."
-headline: "Is there a Snipping Tool on Mac?"
+description: "The Snipping Tool shortcut on a Mac is Shift Command 4, or Shift Command 5 for the full toolbar. The free-form snip is missing, so you can make one here."
+headline: "Snipping Tool on Mac: the shortcuts, and a free-form snip"
 date: "2026-11-28"
+updated: "2026-12-28"
 keyword: "snipping tool for mac"
-faq: [{"q": "Does Mac have a Snipping Tool?", "a": "No. Snipping Tool is a Windows app. The Mac equivalent is the built-in Screenshot app, opened with Shift-Command-5, plus the Shift-Command-3 and Shift-Command-4 shortcuts."}, {"q": "What is the Mac shortcut for Snipping Tool?", "a": "Shift-Command-4 lets you drag over an area, like a rectangle snip. Shift-Command-5 opens the Screenshot app with every option, which is closest to the Snipping Tool overlay."}, {"q": "Can I snip a free-form shape on a Mac?", "a": "Not with the built-in tools. Capture a rectangle with Shift-Command-4 and crop or mark it up afterwards."}]
+faq: [{"q": "Is there a Snipping Tool on Mac?", "a": "Not under that name. Snipping Tool is a Windows app. The Mac equivalent is the Screenshot app that comes with macOS. Press Shift-Command-5 to open it."}, {"q": "What is the Mac shortcut for Snipping Tool?", "a": "Shift-Command-4 to drag over an area, like a rectangle snip. Shift-Command-5 opens the toolbar with every option."}, {"q": "Do I have to download a Snipping Tool for Mac?", "a": "No. The Screenshot app is part of macOS Mojave and every later version, and it is free."}, {"q": "How do I snip and copy on a Mac?", "a": "Press Control-Shift-Command-4 and drag. The snip goes to the clipboard instead of a file. Paste it with Command-V."}, {"q": "Can I snip a free-form shape on a Mac?", "a": "The Screenshot app only takes rectangles and windows. Take a rectangle first, then paste it into the box on this page and draw around the part to keep."}]
 ---
 
-# Is there a Snipping Tool on Mac?
+<script setup>
+import CropBox from "../.vitepress/components/CropBox.vue";
+</script>
 
-<p class="post-meta">By <a href="https://halit.org">Halit Sever</a> · <time datetime="2026-11-28">28 November 2026</time></p>
+# Snipping Tool on Mac: the shortcuts, and a free-form snip
 
-<p class="lead">Snipping Tool is a Windows app, so you will not find it on a Mac. You do not need to install anything to replace it, though: macOS has its own Screenshot app and a set of shortcuts that cover every Snipping Tool mode except free-form.</p>
+<p class="post-meta">By <a href="https://halit.org">Halit Sever</a> · <time datetime="2026-11-28">28 November 2026</time> · Updated <time datetime="2026-12-28">28 December 2026</time></p>
 
-## The Mac version of Snipping Tool
+<p class="lead">Press <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>4</kbd> and drag over the area. That is the rectangle snip. For a toolbar with every option, press <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>5</kbd>. Both are part of macOS, so there is nothing to download.</p>
 
-On Windows, <kbd>Windows</kbd> <kbd>Shift</kbd> <kbd>S</kbd> opens the Snipping Tool overlay. On a Mac, the closest match is <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>5</kbd>, which opens the **Screenshot** app with a toolbar at the bottom of the screen. From there you pick the whole screen, a window or a selected portion, and set a timer or the save location under **Options**. You can also open Screenshot from Spotlight, or from the Utilities folder inside Applications.
-
-The macOS steps here were checked against Apple's [macOS User Guide](https://support.apple.com/guide/mac-help/take-screenshots-or-screen-recordings-mh26782/mac) for macOS 27 Golden Gate and [Apple's screenshot guide](https://support.apple.com/en-us/102646) in November 2026. They have worked the same way since macOS Mojave unless noted.
+Add <kbd>Control</kbd> to copy the snip instead of saving a file. Without it, the picture [lands on the desktop](/blog/where-do-screenshots-go-on-mac).
 
 ## Snipping Tool modes and their Mac equivalents
 
@@ -27,13 +28,25 @@ The macOS steps here were checked against Apple's [macOS User Guide](https://sup
 | Rectangle snip | <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>4</kbd>, then drag over the area |
 | Window snip | <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>4</kbd>, then <kbd>Space</kbd>, then click the window |
 | Full screen snip | <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>3</kbd> |
-| Free-form snip | No built-in equivalent. Take a rectangle and crop it |
+| Free-form snip | Not in macOS. [Draw one below](#make-a-free-form-snip) |
 | Delay | Screenshot app, **Options › Timer** |
 | Copy to clipboard (<kbd>Ctrl</kbd> <kbd>C</kbd>) | Add <kbd>Control</kbd> to any shortcut |
 | Annotate after the snip | Click the floating thumbnail and use Markup |
 | Video snip | Screenshot app, **Record Selected Portion** |
 
-The Windows side is from Microsoft's [Snipping Tool guide](https://support.microsoft.com/en-us/windows/use-snipping-tool-to-capture-screenshots-00246869-1843-655f-f220-97299b865f6b). The free-form mode is the only one without a Mac counterpart.
+The Windows side is from Microsoft's [Snipping Tool guide](https://support.microsoft.com/en-us/windows/use-snipping-tool-to-capture-screenshots-00246869-1843-655f-f220-97299b865f6b). The Mac steps are from Apple's [macOS User Guide](https://support.apple.com/guide/mac-help/take-screenshots-or-screen-recordings-mh26782/mac) for macOS 27 Golden Gate and [Apple's screenshot guide](https://support.apple.com/en-us/102646), read in November 2026.
+
+## Make a free-form snip
+
+This is the one Snipping Tool mode a Mac doesn't have. Take a snip with <kbd>Control</kbd> <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>4</kbd>, paste it here and draw around the part you want:
+
+<CropBox snip />
+
+You get a PNG that is transparent outside your line. The picture stays in your browser. For a square or a fixed ratio, use the box in the [crop guide](/blog/how-to-crop-a-screenshot-on-mac).
+
+## The Screenshot app
+
+<kbd>Shift</kbd> <kbd>Command</kbd> <kbd>5</kbd> is the closest match for <kbd>Windows</kbd> <kbd>Shift</kbd> <kbd>S</kbd>. A toolbar opens at the bottom of the screen. Pick the whole screen, a window or a portion, and set a timer or the save location under **Options**. You can also open Screenshot from Spotlight, or from the Utilities folder inside Applications.
 
 ## Mark up a screenshot like in Snipping Tool
 
@@ -49,17 +62,25 @@ Snipping a browser window always brings the browser along: tabs, the address bar
 
 ## FAQ
 
-### Does Mac have a Snipping Tool?
+### Is there a Snipping Tool on Mac?
 
-No. Snipping Tool is a Windows app. The Mac equivalent is the built-in Screenshot app, opened with Shift-Command-5, plus the Shift-Command-3 and Shift-Command-4 shortcuts.
+Not under that name. Snipping Tool is a Windows app. The Mac equivalent is the Screenshot app that comes with macOS. Press Shift-Command-5 to open it.
 
 ### What is the Mac shortcut for Snipping Tool?
 
-Shift-Command-4 lets you drag over an area, like a rectangle snip. Shift-Command-5 opens the Screenshot app with every option, which is closest to the Snipping Tool overlay.
+Shift-Command-4 to drag over an area, like a rectangle snip. Shift-Command-5 opens the toolbar with every option.
+
+### Do I have to download a Snipping Tool for Mac?
+
+No. The Screenshot app is part of macOS Mojave and every later version, and it is free.
+
+### How do I snip and copy on a Mac?
+
+Press Control-Shift-Command-4 and drag. The snip goes to the clipboard instead of a file. Paste it with Command-V.
 
 ### Can I snip a free-form shape on a Mac?
 
-Not with the built-in tools. Capture a rectangle with Shift-Command-4 and crop or mark it up afterwards.
+The Screenshot app only takes rectangles and windows. Take a rectangle first, then paste it into the box on this page and draw around the part to keep.
 
 ## Related posts
 
