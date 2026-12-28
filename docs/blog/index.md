@@ -44,9 +44,9 @@ A website cannot see a screenshot you take with your operating system. What a pa
 
 The Snipping Tool shortcut on a Mac is Shift Command 4, or Shift Command 5 for the full toolbar. The free-form snip is missing, so you can make one here.
 
-## [Copy a screenshot on Mac and paste it anywhere](/blog/copy-paste-screenshot-mac)
+## [Paste a screenshot on a Mac, or turn it into a file](/blog/copy-paste-screenshot-mac)
 
-Copy a Mac screenshot straight to the clipboard by adding Control to the shortcut, then paste it with Command-V. Also how to copy one that is already saved.
+Take the screenshot with Control Shift Command 4, then press Command V where you want it. Paste it here to check the clipboard or save it as a PNG or JPG.
 
 ## [When screenshots stop working on a Mac](/blog/screenshot-not-working-mac)
 

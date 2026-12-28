@@ -68,5 +68,5 @@ Grab was replaced by the Screenshot app in macOS Mojave. It is in Applications, 
 
 - [Mac screenshot shortcuts: every key combo](/blog/mac-screenshot-shortcuts)
 - [Is there a Snipping Tool on Mac?](/blog/snipping-tool-mac)
-- [Copy a screenshot on Mac and paste it anywhere](/blog/copy-paste-screenshot-mac)
+- [Paste a screenshot on a Mac, or turn it into a file](/blog/copy-paste-screenshot-mac)
 - [All posts](/blog/)

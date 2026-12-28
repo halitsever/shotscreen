@@ -70,5 +70,5 @@ Open the Screenshot app from Spotlight or the Utilities folder in Applications a
 
 - [Mac screenshot shortcuts: every key combo](/blog/mac-screenshot-shortcuts)
 - [Where do screenshots go on Mac?](/blog/where-do-screenshots-go-on-mac)
-- [Copy a screenshot on Mac and paste it anywhere](/blog/copy-paste-screenshot-mac)
+- [Paste a screenshot on a Mac, or turn it into a file](/blog/copy-paste-screenshot-mac)
 - [All posts](/blog/)

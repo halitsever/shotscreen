@@ -1,18 +1,23 @@
 ---
-title: "How to Copy and Paste a Screenshot on Mac"
+title: "How to Paste a Screenshot on Mac, or Save It as a File"
 titleTemplate: false
-description: "Copy a Mac screenshot straight to the clipboard by adding Control to the shortcut, then paste it with Command-V. Also how to copy one that is already saved."
-headline: "Copy a screenshot on Mac and paste it anywhere"
+description: "Take the screenshot with Control Shift Command 4, then press Command V where you want it. Paste it here to check the clipboard or save it as a PNG or JPG."
+headline: "Paste a screenshot on a Mac, or turn it into a file"
 date: "2026-11-28"
+updated: "2026-12-28"
 keyword: "how to paste screenshot on mac"
-faq: [{"q": "How do I copy a screenshot to the clipboard on a Mac?", "a": "Add Control to the shortcut: Control-Shift-Command-3 for the whole screen or Control-Shift-Command-4 for an area. Then paste with Command-V."}, {"q": "Where is the clipboard on a Mac?", "a": "It has no window of its own. In Finder, Edit › Show Clipboard shows what is on it, and Preview's File › New from Clipboard opens a copied image."}, {"q": "Can I stop Mac screenshots from saving files?", "a": "Yes. In the Screenshot app (Shift-Command-5), open Options and choose Clipboard under Save to. The shortcuts then copy instead of saving."}]
+faq: [{"q": "How do I copy a screenshot to the clipboard on a Mac?", "a": "Add Control to the shortcut: Control-Shift-Command-3 for the whole screen or Control-Shift-Command-4 for an area. Then paste with Command-V."}, {"q": "How do I save a pasted screenshot as a file?", "a": "In Preview, choose File › New from Clipboard and save it. Or paste it into the box on this page and press Save as PNG or Save as JPG."}, {"q": "Where is the clipboard on a Mac?", "a": "It has no window of its own. In Finder, Edit › Show Clipboard shows what is on it, and Preview's File › New from Clipboard opens a copied image."}, {"q": "Can I stop Mac screenshots from saving files?", "a": "Yes. In the Screenshot app (Shift-Command-5), open Options and choose Clipboard under Save to. The shortcuts then copy instead of saving."}]
 ---
 
-# Copy a screenshot on Mac and paste it anywhere
+# Paste a screenshot on a Mac, or turn it into a file
 
-<p class="post-meta">By <a href="https://halit.org">Halit Sever</a> · <time datetime="2026-11-28">28 November 2026</time></p>
+<p class="post-meta">By <a href="https://halit.org">Halit Sever</a> · <time datetime="2026-11-28">28 November 2026</time>, updated <time datetime="2026-12-28">28 December 2026</time></p>
 
-<p class="lead">A Mac saves screenshots as files on the desktop by default. When you only want to paste the image into a chat, an email or a document, add the Control key to the shortcut and the screenshot goes to the clipboard instead, with no file left behind.</p>
+<p class="lead">Hold Control while you take the screenshot: <kbd>Control</kbd> <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>4</kbd>, then drag. Click where the picture should go and press <kbd>Command</kbd> <kbd>V</kbd>. Try it here:</p>
+
+<PasteBox />
+
+If the picture shows up, your clipboard is fine. You can also save it as a file, for example when a website wants an upload. The picture stays in your browser.
 
 ## Screenshot to the clipboard
 
@@ -43,7 +48,8 @@ From now on <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>3</kbd> and <kbd>Shift</kbd
 
 ## When paste does not work
 
-- **The app does not accept images.** Plain text fields, such as a Terminal window or a code editor set to plain text, cannot take a picture. Paste into Preview with **File › New from Clipboard** to check that the image is really on the clipboard.
+- **Find out which side fails.** Paste into the box at the top. If the picture appears there, the other app is the problem. If not, take the screenshot again.
+- **The app does not accept images.** Plain text fields, such as a Terminal window or a code editor set to plain text, cannot take a picture.
 - **You pressed the shortcut without Control.** The screenshot went to a file instead. Look on the desktop or in the folder set under **Save to**, as described in [where screenshots go on Mac](/blog/where-do-screenshots-go-on-mac).
 - **Something else was copied afterwards.** Take the screenshot again.
 
@@ -56,6 +62,10 @@ From now on <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>3</kbd> and <kbd>Shift</kbd
 ### How do I copy a screenshot to the clipboard on a Mac?
 
 Add Control to the shortcut: Control-Shift-Command-3 for the whole screen or Control-Shift-Command-4 for an area. Then paste with Command-V.
+
+### How do I save a pasted screenshot as a file?
+
+In Preview, choose File › New from Clipboard and save it. Or paste it into the box on this page and press Save as PNG or Save as JPG.
 
 ### Where is the clipboard on a Mac?
 
@@ -71,3 +81,7 @@ Yes. In the Screenshot app (Shift-Command-5), open Options and choose Clipboard 
 - [Where do screenshots go on Mac?](/blog/where-do-screenshots-go-on-mac)
 - [Is there a Snipping Tool on Mac?](/blog/snipping-tool-mac)
 - [All posts](/blog/)
+
+<script setup>
+import PasteBox from "../.vitepress/components/PasteBox.vue";
+</script>

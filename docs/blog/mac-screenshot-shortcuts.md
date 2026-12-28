@@ -152,6 +152,6 @@ Press the Windows key, Shift and 3 for the entire screen, or the Windows key, Sh
 - [Where do screenshots go on Mac?](/blog/where-do-screenshots-go-on-mac)
 - [Is there a Snipping Tool on Mac?](/blog/snipping-tool-mac)
 - [How to print screen on a Mac](/blog/print-screen-on-mac)
-- [Copy a screenshot on Mac and paste it anywhere](/blog/copy-paste-screenshot-mac)
+- [Paste a screenshot on a Mac, or turn it into a file](/blog/copy-paste-screenshot-mac)
 - [Mac screenshot not working](/blog/screenshot-not-working-mac)
 - [All posts](/blog/)
