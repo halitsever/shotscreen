@@ -86,5 +86,5 @@ The Screenshot app only takes rectangles and windows. Take a rectangle first, th
 
 - [Mac screenshot shortcuts: every key combo](/blog/mac-screenshot-shortcuts)
 - [How to crop a screenshot on Mac](/blog/how-to-crop-a-screenshot-on-mac)
-- [Copy a screenshot on Mac and paste it anywhere](/blog/copy-paste-screenshot-mac)
+- [Paste a screenshot on a Mac, or turn it into a file](/blog/copy-paste-screenshot-mac)
 - [All posts](/blog/)

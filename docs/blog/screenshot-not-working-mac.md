@@ -74,5 +74,5 @@ Some apps, such as the Apple TV app, do not let their windows be captured, so wh
 
 - [Mac screenshot shortcuts: every key combo](/blog/mac-screenshot-shortcuts)
 - [Where do screenshots go on Mac?](/blog/where-do-screenshots-go-on-mac)
-- [Copy a screenshot on Mac and paste it anywhere](/blog/copy-paste-screenshot-mac)
+- [Paste a screenshot on a Mac, or turn it into a file](/blog/copy-paste-screenshot-mac)
 - [All posts](/blog/)
