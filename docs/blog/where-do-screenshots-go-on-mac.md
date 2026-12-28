@@ -100,6 +100,6 @@ To the same place as screenshots, the desktop by default, as .mov files named Sc
 ## Related posts
 
 - [Mac screenshot shortcuts: every key combo](/blog/mac-screenshot-shortcuts)
-- [When screenshots stop working on a Mac](/blog/screenshot-not-working-mac)
+- [Mac screenshot not working: test the keys, then fix it](/blog/screenshot-not-working-mac)
 - [Delete screenshots on a Mac and keep the desktop clear](/blog/delete-screenshots-mac)
 - [All posts](/blog/)

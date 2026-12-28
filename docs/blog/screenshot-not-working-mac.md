@@ -1,56 +1,58 @@
 ---
-title: "Mac Screenshot Not Working? What to Check"
+title: "Mac Screenshot Not Working? Test Your Keys Here"
 titleTemplate: false
-description: "Mac screenshot shortcuts doing nothing, or screenshots that never show up? Check the shortcut settings, save location, thumbnail, blocked apps and permissions."
-headline: "When screenshots stop working on a Mac"
+description: "Press Shift Command 4 on this page and see why your Mac takes no screenshot: the shortcut is off, another app has it, or the file went to another folder."
+headline: "Mac screenshot not working: test the keys, then fix it"
 date: "2026-11-28"
+updated: "2026-12-28"
 keyword: "mac screenshot not working"
-faq: [{"q": "Why is Shift-Command-4 not working on my Mac?", "a": "The shortcut may be turned off or changed. Check System Settings › Keyboard › Keyboard Shortcuts › Screenshots, and make sure no other app uses the same keys."}, {"q": "Why can't I find the screenshot I just took?", "a": "It may have gone to another folder or the clipboard, set under Options › Save to in the Screenshot app, or it may still be waiting behind the floating thumbnail."}, {"q": "Why is my screenshot black?", "a": "Some apps, such as the Apple TV app, do not let their windows be captured, so what they show is left out of the screenshot or appears black."}]
+faq: [{"q": "Why is Shift-Command-4 not working on my Mac?", "a": "The shortcut may be turned off or changed. Check System Settings › Keyboard › Keyboard Shortcuts › Screenshots, and make sure no other app uses the same keys."}, {"q": "Why can't I find the screenshot I just took?", "a": "It may have gone to another folder or the clipboard, set under Options › Save to in the Screenshot app, or it may still be waiting behind the floating thumbnail."}, {"q": "Why is my screenshot black?", "a": "Some apps don't let you capture their windows. Apple names DVD Player as an example."}, {"q": "How do I turn screenshots back on, on a Mac?", "a": "Open System Settings › Keyboard › Keyboard Shortcuts › Screenshots and tick the lines, or click Restore Defaults."}]
 ---
 
-# When screenshots stop working on a Mac
+# Mac screenshot not working: test the keys, then fix it
 
-<p class="post-meta">By <a href="https://halit.org">Halit Sever</a> · <time datetime="2026-11-28">28 November 2026</time></p>
+<p class="post-meta">By <a href="https://halit.org">Halit Sever</a> · <time datetime="2026-11-28">28 November 2026</time>, updated <time datetime="2026-12-28">28 December 2026</time></p>
 
-<p class="lead">When a Mac screenshot fails, either the shortcut does nothing at all, or it works and the file does not appear where you expect. The checks below go from the most common cause to the least, and each one takes a minute or less.</p>
+<p class="lead">Either the shortcut does nothing, or it works and the file is somewhere else. This test tells you which:</p>
 
-## 1. Try the Screenshot app
+<KeyTest />
 
-Press <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>5</kbd>, or open **Screenshot** from Spotlight or the Utilities folder in Applications. If the toolbar opens and a capture works from there, macOS is fine and the problem is the keyboard shortcut. If the app also fails, skip to the later checks.
+It works because macOS takes a screenshot shortcut before the browser sees it. If the number reaches this page, macOS didn't want it. Your keys are not sent anywhere.
 
-The macOS steps here were checked against Apple's [macOS User Guide](https://support.apple.com/guide/mac-help/take-screenshots-or-screen-recordings-mh26782/mac) for macOS 27 Golden Gate and [Apple's screenshot guide](https://support.apple.com/en-us/102646) in November 2026. They have worked the same way since macOS Mojave unless noted.
-
-## 2. Check that the shortcuts are on
-
-The shortcuts can be turned off or changed in System Settings, sometimes by another app that took them over.
+## 1. The shortcut is off
 
 1. Open **Apple menu › System Settings › Keyboard**.
 2. Click **Keyboard Shortcuts** and choose **Screenshots** in the sidebar.
-3. Make sure each shortcut is ticked. Double-click one to see or set its keys.
+3. Tick every line. **Restore Defaults** brings the usual keys back.
 
-If you recently installed a screenshot or window-manager app, check its own settings too. Two apps cannot use the same key combination.
+A warning icon next to a line means that two shortcuts use the same keys.
 
-## 3. Look in the right place
+## 2. Another app takes the keys
 
-Often the screenshot worked and was saved somewhere else:
+Screenshot, clipboard and window apps can use the same keys. Check their settings, or quit them one by one and run the test again.
 
-- **Save to points elsewhere.** The Screenshot app's **Options › Save to** decides where the shortcuts save. It may be set to a folder, to Clipboard, or to an app such as Preview.
-- **You held Control.** That copies the image to the clipboard instead of saving a file. See [copy and paste a screenshot](/blog/copy-paste-screenshot-mac).
-- **The thumbnail is still showing.** The file is written once the floating thumbnail in the corner disappears. Swipe it to the right to save at once.
+Need a screenshot right now? Open **Screenshot** in **Applications › Utilities**. It needs no shortcut.
 
-The full rundown is in [where screenshots go on Mac](/blog/where-do-screenshots-go-on-mac).
+## 3. It works, but there is no file
 
-## 4. The app does not allow it
+- **It goes to another folder.** Press <kbd>Shift</kbd> <kbd>Command</kbd> <kbd>5</kbd>, click **Options** and look under **Save to**. More on this in [where screenshots go on a Mac](/blog/where-do-screenshots-go-on-mac).
+- **You held Control.** That copies the picture and makes no file. [Paste it here to save it](/blog/copy-paste-screenshot-mac).
+- **The thumbnail is still there.** The file is saved when the small picture in the corner disappears. Swipe it to the right to save at once.
+- **The folder is gone.** If you deleted or renamed the folder under **Save to**, choose Desktop again.
 
-Apple notes that some apps, such as the Apple TV app and DVD Player, may not let you capture their windows. What such an app shows is left out of the capture or appears black. This is the app's choice, not a fault on your Mac.
+## 4. The screenshot is black
 
-## 5. A third-party app cannot capture
+Some apps don't let you capture their windows. Apple names DVD Player as an example. Your Mac is fine.
+
+## 5. Only one screenshot app fails
 
 Apps other than Apple's need permission to see the screen. Open **Apple menu › System Settings › Privacy & Security**, scroll down, click **Screen & System Audio Recording** and turn the app on. The built-in shortcuts do not need this permission, so if only the third-party app fails, this is the place to look.
 
 ## 6. Restart
 
-If nothing above helps, restart the Mac. That resets the system processes that handle screenshots and keyboard shortcuts, and it is quicker than further digging.
+If the test says the keys are fine and still nothing happens, restart the Mac.
+
+The steps were checked against Apple's [macOS User Guide](https://support.apple.com/guide/mac-help/take-screenshots-or-screen-recordings-mh26782/mac) and its [screenshot page](https://support.apple.com/en-us/102646) in December 2026.
 
 ## Website screenshots
 
@@ -68,7 +70,11 @@ It may have gone to another folder or the clipboard, set under Options › Save 
 
 ### Why is my screenshot black?
 
-Some apps, such as the Apple TV app, do not let their windows be captured, so what they show is left out of the screenshot or appears black.
+Some apps don't let you capture their windows. Apple names DVD Player as an example.
+
+### How do I turn screenshots back on, on a Mac?
+
+Open System Settings › Keyboard › Keyboard Shortcuts › Screenshots and tick the lines, or click Restore Defaults.
 
 ## Related posts
 
@@ -76,3 +82,7 @@ Some apps, such as the Apple TV app, do not let their windows be captured, so wh
 - [Where do screenshots go on Mac?](/blog/where-do-screenshots-go-on-mac)
 - [Paste a screenshot on a Mac, or turn it into a file](/blog/copy-paste-screenshot-mac)
 - [All posts](/blog/)
+
+<script setup>
+import KeyTest from "../.vitepress/components/KeyTest.vue";
+</script>
