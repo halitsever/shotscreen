@@ -48,9 +48,9 @@ The Snipping Tool shortcut on a Mac is Shift Command 4, or Shift Command 5 for t
 
 Take the screenshot with Control Shift Command 4, then press Command V where you want it. Paste it here to check the clipboard or save it as a PNG or JPG.
 
-## [When screenshots stop working on a Mac](/blog/screenshot-not-working-mac)
+## [Mac screenshot not working: test the keys, then fix it](/blog/screenshot-not-working-mac)
 
-Mac screenshot shortcuts doing nothing, or screenshots that never show up? Check the shortcut settings, save location, thumbnail, blocked apps and permissions.
+Press Shift Command 4 on this page and see why your Mac takes no screenshot: the shortcut is off, another app has it, or the file went to another folder.
 
 ## [Delete screenshots on a Mac and keep the desktop clear](/blog/delete-screenshots-mac)
 
