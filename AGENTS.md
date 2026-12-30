@@ -27,5 +27,5 @@ Electron and Vue desktop app: a frameless browser for clean website screenshots,
 - Conventional-commit subject lines only, in English, with no body and no trailer.
 - Work on a branch and open a pull request. The owner merges.
 - No emoji in new text. Code comments are short, one line where possible, and explain why.
-- The README follows the owner's template. Every image served from `halitsever-api.vercel.app` stays byte-for-byte; only the `title=` value of `api/repo-title` and the issue wrapper link may be corrected.
+- The README follows the owner's template. Every image served from `halitsever-api.vercel.app` stays byte-for-byte; only the issue wrapper link may be corrected. `assets/readme-banner.webp` replaces the template's icon and `api/repo-title` image, so don't add them back.
 - Version bumps and publishing releases are done by the owner.

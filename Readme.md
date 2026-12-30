@@ -1,7 +1,5 @@
 <p align="center" class="logo-section">
-<img src="https://github.com/halitsever/shotscreen/blob/main/src/assets/logo.png?raw=true" alt="Shotscreen logo" height="80" width="80"/>
-</br>
-<img src="https://halitsever-api.vercel.app/api/repo-title?title=Shotscreen">
+<img src="assets/readme-banner.webp" width="100%" alt="Shotscreen: website screenshot tool for Mac"/>
 
 <p align="center">
 Shotscreen Browser: a frameless desktop browser for taking clean website screenshots on a Mac, with viewport presets, full-page capture, rounded corners and dark mode. Built with Electron and Vue.<br>
