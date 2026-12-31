@@ -1,18 +1,23 @@
 ---
-title: "How to Delete Screenshots on Mac, One or All"
+title: "How to Delete Screenshots on a Mac: One, All or Old Ones"
 titleTemplate: false
-description: "Delete one screenshot from its thumbnail or Finder, remove every screenshot at once with a Finder search, and stop new ones piling up on the desktop."
+description: "Delete one screenshot with Command Delete, find every screenshot on your Mac whatever its name, or move the ones older than 30 days to the Trash."
 headline: "Delete screenshots on a Mac and keep the desktop clear"
 date: "2026-11-28"
+updated: "2026-12-31"
 keyword: "how to delete screenshots on mac"
-faq: [{"q": "How do I delete all screenshots on my Mac at once?", "a": "Search Finder with Command-F for files whose name matches Screenshot, select the results and press Command-Delete. Check the list first, then empty the Trash."}, {"q": "Can I delete a screenshot right after taking it?", "a": "Yes. Click the floating thumbnail and use the Delete button in the window that opens."}, {"q": "How do I stop screenshots saving to my desktop?", "a": "Press Shift-Command-5, click Options and choose another folder or Clipboard under Save to."}]
+faq: [{"q": "How do I delete all screenshots on my Mac at once?", "a": "Press Command-F in Finder, choose This Mac and type kMDItemIsScreenCapture:1. Check the list, select the files and press Command-Delete, then empty the Trash."}, {"q": "How do I delete a screenshot on a MacBook Air or Pro?", "a": "The same way as on any Mac: click the file on the desktop or in Finder and press Command-Delete. It goes to the Trash."}, {"q": "Can I delete a screenshot right after taking it?", "a": "Yes. Click the floating thumbnail and use the Delete button in the window that opens."}, {"q": "How do I stop screenshots saving to my desktop?", "a": "Press Shift-Command-5, click Options and choose another folder or Clipboard under Save to."}]
 ---
+
+<script setup>
+import CleanupCommand from "../.vitepress/components/CleanupCommand.vue";
+</script>
 
 # Delete screenshots on a Mac and keep the desktop clear
 
-<p class="post-meta">By <a href="https://halit.org">Halit Sever</a> · <time datetime="2026-11-28">28 November 2026</time></p>
+<p class="post-meta">By <a href="https://halit.org">Halit Sever</a> · <time datetime="2026-11-28">28 November 2026</time>, updated <time datetime="2026-12-31">31 December 2026</time></p>
 
-<p class="lead">Screenshots pile up because each one is saved as its own file, and by default they all land on the desktop. You can delete them one at a time, find and remove all of them in one go, or change the setting so they stop collecting there.</p>
+<p class="lead">Click the screenshot on your desktop or in Finder and press <kbd>Command</kbd> <kbd>Delete</kbd>. To clear many at once, search for everything macOS has marked as a screenshot, or use the command below to move only the old ones to the Trash.</p>
 
 ## Delete a screenshot you just took
 
@@ -26,12 +31,22 @@ Select the file on the desktop or in Finder and press <kbd>Command</kbd> <kbd>De
 
 ## Find and delete every screenshot
 
-1. Open a Finder window and press <kbd>Command</kbd> <kbd>F</kbd> to start a search.
+macOS marks each screenshot it takes, so you can find them even after renaming them or when the file name is in another language.
+
+1. Open a Finder window and press <kbd>Command</kbd> <kbd>F</kbd>.
 2. Choose **This Mac** to search everywhere, or the folder where your screenshots are saved.
-3. Type `Screenshot` in the search field and choose **Name matches: Screenshot**. Every screenshot's file name begins with that word.
+3. Type `kMDItemIsScreenCapture:1` in the search field.
 4. Check the list, select the files you want to remove (<kbd>Command</kbd> <kbd>A</kbd> selects all) and press <kbd>Command</kbd> <kbd>Delete</kbd>.
 
-Look before you delete everything: other files can also have "Screenshot" in their name. Empty the Trash when you are sure.
+Look before you delete everything: the list also holds screenshots you put in a project folder on purpose. A screenshot someone sent you may not carry the mark. To find those, type `Screenshot` and choose **Name matches: Screenshot**.
+
+## Delete old screenshots with one command
+
+Choose a folder and an age, then paste the first command into Terminal to see the files. If the list is right, run the second one.
+
+<CleanupCommand />
+
+Both commands use Spotlight's index, so they find nothing in a folder or on a disk that Spotlight does not search. The age is counted from the day the file was created. The commands were tested on macOS 26 with renamed screenshots, subfolders, and spaces and an apostrophe in the folder name.
 
 ## Group them with Stacks first
 
@@ -52,7 +67,11 @@ If your screenshots are on the desktop, click the desktop and choose **View › 
 
 ### How do I delete all screenshots on my Mac at once?
 
-Search Finder with Command-F for files whose name matches Screenshot, select the results and press Command-Delete. Check the list first, then empty the Trash.
+Press Command-F in Finder, choose This Mac and type kMDItemIsScreenCapture:1. Check the list, select the files and press Command-Delete, then empty the Trash.
+
+### How do I delete a screenshot on a MacBook Air or Pro?
+
+The same way as on any Mac: click the file on the desktop or in Finder and press Command-Delete. It goes to the Trash.
 
 ### Can I delete a screenshot right after taking it?
 

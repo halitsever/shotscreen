@@ -1,18 +1,27 @@
 ---
-title: "Can a Website Detect Screenshots? What It Can See"
+title: "Can a Website Detect Screenshots? Test This Page"
 titleTemplate: false
-description: "A website cannot see a screenshot you take with your operating system. What a page can notice (keys, focus, DevTools, page changes) and what it cannot."
+description: "No website is told that you took a screenshot. Test it on this page, see what Canvas logs, and why YouTube says it detected this screenshot."
 headline: "Can a website detect screenshots?"
 date: "2026-11-28"
+updated: "2026-12-31"
 keyword: "can a website detect screenshots"
-faq: [{"q": "Can a website tell if I screenshot it on my phone?", "a": "Not from the browser. Native apps can on some systems, iOS tells apps about screenshots, but a website in Safari or Chrome cannot."}, {"q": "Can Chrome extensions be detected when taking screenshots?", "a": "Sometimes. Extensions that scroll, resize or modify the page while capturing make changes the page can observe. A change in size or content is all the page sees, not the screenshot."}]
+faq: [{"q": "Can a website tell if I screenshot it on my phone?", "a": "Not from the browser. Native apps can on some systems, iOS tells apps about screenshots, but a website in Safari or Chrome cannot."}, {"q": "Can Canvas detect screenshots during a quiz?", "a": "Not in a normal browser. The quiz log can show that you left the quiz page, but it has no entry for screenshots. A lockdown browser or proctoring program can do more."}, {"q": "Why does it say YouTube detected this screenshot?", "a": "Android 14 and later shows this notice when an app has asked to be told about screenshots. The app learns that you took one, but does not get the image."}, {"q": "Can Chrome extensions be detected when taking screenshots?", "a": "Sometimes. Extensions that scroll, resize or modify the page while capturing make changes the page can observe. A change in size or content is all the page sees, not the screenshot."}]
 ---
+
+<script setup>
+import NoticeTest from "../.vitepress/components/NoticeTest.vue";
+</script>
 
 # Can a website detect screenshots?
 
-<p class="post-meta">By <a href="https://halit.org">Halit Sever</a> · <time datetime="2026-11-28">28 November 2026</time></p>
+<p class="post-meta">By <a href="https://halit.org">Halit Sever</a> · <time datetime="2026-11-28">28 November 2026</time>, updated <time datetime="2026-12-31">31 December 2026</time></p>
 
 <p class="lead">No. A web page has no way to find out that you took a screenshot with your operating system's tools. It runs inside the browser's sandbox and never sees the image. It can notice a few things around a screenshot, though, and apps on your phone can do more than websites can.</p>
+
+<NoticeTest />
+
+The test listens for everything described under [what a page can notice](#what-a-page-can-notice). If the list stays empty, the page learned nothing.
 
 ## Why a page cannot see an OS screenshot
 
@@ -29,9 +38,26 @@ The Mac's screenshot shortcuts and the Screenshot app run in macOS, outside the 
 
 Netflix and similar services play video through DRM. When you capture the screen, the video area often comes out black. That is not the website detecting anything: the operating system and browser keep protected video out of captures.
 
+## Can Canvas detect screenshots?
+
+In a normal browser, Canvas is a website like any other, so it is not told about a screenshot. Its quiz log can show that you left the page. Instructure, the company behind Canvas, [lists the entries](https://community.instructure.com/en/instructure/kb/articles/661037-how-do-i-view-a-quiz-log-for-a-student): "Stopped viewing the Canvas quiz-taking page" appears when a student closes the tab, opens a new one or goes to a different program. There is no entry for screenshots. The same page says the logs should not be used to identify cheating.
+
+A screenshot tool that opens its own window can take the focus away from the page for a moment. The test above shows whether yours does.
+
+The same limits apply to other course sites that run in a normal browser. A lockdown browser or a proctoring program is different: it is software installed on the computer, and it can block or record far more than a web page. Your school can tell you what it uses.
+
+## "YouTube detected this screenshot": what it means
+
+This message comes from Android, not from a website. Since Android 14 an app can ask to be told when you take a screenshot while it is open, and the phone shows you a notice each time that happens. [Android's documentation](https://developer.android.com/about/versions/14/features/screenshot-detection) says two useful things about it:
+
+- The app learns that a screenshot was taken. It does not get the image.
+- Only screenshots taken with the hardware buttons are detected this way.
+
+You see the same notice with the name of another app, such as TikTok, LinkedIn or Messenger, when that app uses the feature. The notice does not say what the app does with the information. Your screenshot is saved as usual, unless the app also blocks screenshots.
+
 ## Apps can detect screenshots, websites cannot
 
-Native apps run with more access than web pages. iOS tells apps when the user takes a screenshot, which is how some messaging apps notify the other person. Android apps can block screenshots of their own windows. None of this is available to a website in a mobile browser.
+Native apps run with more access than web pages. iOS [sends apps a notification](https://developer.apple.com/documentation/uikit/uiapplication/userdidtakescreenshotnotification) when a person takes a screenshot, and Android 14 and later can do the same. Android apps can also block screenshots of their own windows. What an app does next, such as telling the other person in a chat, is up to the app. None of this is available to a website in a mobile browser.
 
 ## What Shotscreen does to a page
 
@@ -49,6 +75,14 @@ It does not send anything about the capture to the site. A page that watched its
 ### Can a website tell if I screenshot it on my phone?
 
 Not from the browser. Native apps can on some systems, iOS tells apps about screenshots, but a website in Safari or Chrome cannot.
+
+### Can Canvas detect screenshots during a quiz?
+
+Not in a normal browser. The quiz log can show that you left the quiz page, but it has no entry for screenshots. A lockdown browser or proctoring program can do more.
+
+### Why does it say YouTube detected this screenshot?
+
+Android 14 and later shows this notice when an app has asked to be told about screenshots. The app learns that you took one, but does not get the image.
 
 ### Can Chrome extensions be detected when taking screenshots?
 
