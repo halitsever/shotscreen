@@ -38,7 +38,7 @@ There is no Print Screen key on a Mac. The shortcuts that replace it, what happe
 
 ## [Can a website detect screenshots?](/blog/can-a-website-detect-screenshots)
 
-A website cannot see a screenshot you take with your operating system. What a page can notice (keys, focus, DevTools, page changes) and what it cannot.
+No website is told that you took a screenshot. Test it on this page, see what Canvas logs, and why YouTube says it detected this screenshot.
 
 ## [Snipping Tool on Mac: the shortcuts, and a free-form snip](/blog/snipping-tool-mac)
 
@@ -54,7 +54,7 @@ Press Shift Command 4 on this page and see why your Mac takes no screenshot: the
 
 ## [Delete screenshots on a Mac and keep the desktop clear](/blog/delete-screenshots-mac)
 
-Delete one screenshot from its thumbnail or Finder, remove every screenshot at once with a Finder search, and stop new ones piling up on the desktop.
+Delete one screenshot with Command Delete, find every screenshot on your Mac whatever its name, or move the ones older than 30 days to the Trash.
 
 ## [View the mobile version of a website on PC or Mac](/blog/view-mobile-version-of-website)
 
