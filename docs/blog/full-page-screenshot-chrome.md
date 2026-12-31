@@ -75,6 +75,6 @@ The page is taller than Chrome can capture in one image. In our test it started 
 ## Related posts
 
 - [Scrolling screenshot on a Mac](/blog/full-page-screenshot-mac)
-- [How to get a higher resolution screenshot on Mac](/blog/higher-resolution-screenshot-mac)
+- [Get a higher resolution screenshot on a Mac](/blog/higher-resolution-screenshot-mac)
 - [Can a website detect screenshots?](/blog/can-a-website-detect-screenshots)
 - [All posts](/blog/)

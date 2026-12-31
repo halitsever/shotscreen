@@ -101,5 +101,5 @@ Yes, with Edit, Undo, or later with File, Revert To if macOS kept an earlier ver
 
 - [Mac screenshot shortcuts: every key combo](/blog/mac-screenshot-shortcuts)
 - [Where do screenshots go on Mac?](/blog/where-do-screenshots-go-on-mac)
-- [How to get a higher resolution screenshot on Mac](/blog/higher-resolution-screenshot-mac)
+- [Get a higher resolution screenshot on a Mac](/blog/higher-resolution-screenshot-mac)
 - [All posts](/blog/)

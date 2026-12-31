@@ -28,9 +28,9 @@ Save a full page from Safari, Chrome or Firefox, capture chats and other apps, a
 
 Chrome can take a full page screenshot with no extension: DevTools has Capture full size screenshot. Steps for Mac and Windows, phone sizes and pitfalls.
 
-## [How to get a higher resolution screenshot on Mac](/blog/higher-resolution-screenshot-mac)
+## [Get a higher resolution screenshot on a Mac](/blog/higher-resolution-screenshot-mac)
 
-Why Mac screenshots look blurry, how Retina scaling sets their pixel size, and how to get a sharper, higher resolution screenshot of the screen or a web page.
+Check how many pixels your screenshot has and get more: zoom first, use a Retina display, save a web page at 3x or turn a PDF into a large, sharp PNG.
 
 ## [How to print screen on a Mac](/blog/print-screen-on-mac)
 
