@@ -126,5 +126,5 @@ Google retired it in December 2023, and its old address now redirects to the [Li
 
 - [Scrolling screenshot on a Mac](/blog/full-page-screenshot-mac)
 - [Full page screenshot in Chrome without an extension](/blog/full-page-screenshot-chrome)
-- [How to get a higher resolution screenshot on Mac](/blog/higher-resolution-screenshot-mac)
+- [Get a higher resolution screenshot on a Mac](/blog/higher-resolution-screenshot-mac)
 - [All posts](/blog/)

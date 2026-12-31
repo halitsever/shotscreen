@@ -119,5 +119,5 @@ In your Downloads folder, as a PNG named after the page.
 
 - [Mac screenshot shortcuts: every key combo](/blog/mac-screenshot-shortcuts)
 - [Full page screenshot in Chrome without an extension](/blog/full-page-screenshot-chrome)
-- [How to get a higher resolution screenshot on Mac](/blog/higher-resolution-screenshot-mac)
+- [Get a higher resolution screenshot on a Mac](/blog/higher-resolution-screenshot-mac)
 - [All posts](/blog/)
